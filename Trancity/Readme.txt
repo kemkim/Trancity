@@ -1,350 +1,475 @@
-﻿Прочитайте меня!
+# Read Me!
 
-0) Установка и запуск
+## 0) Installation and Launch
 
-Установка осуществляется путём распаковки содержимого архива в любое удобное место.
-Обращаю внимание: запуск игры напрямую из архива приведёт к непредсказуемым ошибкам!
+Installation is performed by extracting the contents of the archive to any convenient location.
 
-Минимальные требования для запуска игры:
-• Windows XP или выше;
-• .NET Framework: 2.0 (только для Windows XP) или 3.5 SP1 (для более новых ОС Windows); 
-• Последний DirectX 9.0c (Jun 2010);
-• SlimDX Runtime для .NET 2.0 (скачать можно здесь: https://code.google.com/archive/p/slimdx/downloads);
+**Please note:** Running the game directly from the archive may result in unpredictable errors!
 
-Обязательные файлы для запуска:
-DotR.dll, DotR.pdb, SlimDX.dll (необязательно).
+Minimum system requirements:
+• Windows XP or later;
+• .NET Framework: 2.0 (Windows XP only) or 3.5 SP1 (newer Windows versions);
+• Latest DirectX 9.0c (June 2010);
+• SlimDX Runtime for .NET 2.0 (available here: https://code.google.com/archive/p/slimdx/downloads);
 
-1) Общее управление
+Required files for launching the game:
+DotR.dll, DotR.pdb, SlimDX.dll (optional).
 
-Приведены английские названия клавиш. В скобочках указанно управление старого типа, для отдельной версии Trancity_oldCont.exe.
+## 1) General Controls
 
-Можно поворачивать и перемещать камеру (относительно ТС или земли). 
-Движение мыши поворачивает камеру, движение мыши с нажатой левой кнопкой перемещает камеру (горизонтально).
-Поворот колёсика мыши перемещает камеру вверх и вниз.
-Правая кнопка мыши освобождает камеру от ТС либо закрепляет на него.
-Камеру можно закрепить на любое ТС. 
-Для этого нужно приблизиться к этому транспортному средству в незакреплённом режиме и нажать правую кнопку мыши. 
-При этом управление также перейдёт к выбранному ТС.
-Чтобы отменить закрепление за ТС, можно нажать F9 или отлететь на 200 метров. 
+The English names of the keys are used below. The controls shown in parentheses are the old control scheme, available in the separate Trancity_oldCont.exe version.
 
-Tab - вид сверху. В нём так же можно перемещать камеру движением мыши с зажатой левой кнопкой, 
- освобождаться\привязываться к транспорту с помощью ПКМ, менять масштаб колёсиком мыши.
- 
-Включить ТС - Y. Опустить/поднять токоприёмник - T.
-Пусковая/ходовая позиция- W (↑), Тормозная позиция - S(↓).  Реверс - Backspace, но ходовая позиция и скорость должны быть равны нулю.
-Сброс хода - Alt. Выравнить руль - Пробел.
-Стояночный тормоз - V(B).
-Поворотник левый - Q, правый - E(W), аварийка - O(E).
-Двери - G(S) (Дверь у водителя), H(D) (Остальные). Так же работают и цифры (от клавиши 1 до 9).
-Переключение управления: L(A) - с автоматического на полуавтоматическое, M - с полуавтоматического на ручное.
+You can rotate and move the camera (relative to a vehicle or the ground).
 
-2) Управление трамваем
+Moving the mouse rotates the camera. Moving the mouse while holding the left mouse button moves the camera horizontally.
 
-Трамвай управляется контроллером. 
-Позиции контроллера переключаются W и S соответственно. 
-Тормозные позиции: ТР, Т4, Т3, Т2, Т1
-Выбег - 0
-Ходовые позиции: М, Х1, Х2, Х3.
-Направление движения меняется клавишей Backspace (только при выключенном контроллере). 
-У трамвая есть токоприёмник, его можно поднимать и опускать клавишей T. 
-При опущеном токоприёмнике невозможно ускорение, электродинамический тормоз и переключение стрелок. 
-Ещё у трамвая есть несколько дверей. Открыть/закрыть первую дверь - клавиша G(S). 
-Открыть/закрыть остальные двери - клавиша H(D). Включить/выключить - клавиша Y. 
-Указатели поворота переключаются Q и E(W) соответственно. Аварийная сигнализация - клавиша O(E).
+Scrolling the mouse wheel moves the camera up and down.
 
-Кроме ручного управления, есть автоматическое, т.е. трамвай может самостоятельно управлять собой. 
-Клавиша L(A) переключает автоматическое управление, клавиша M - ручное.
-В автоматическом режиме трамвай следует по маршруту.
+The right mouse button detaches the camera from a vehicle or attaches it to one.
 
-При проезде стрелок: для проезда стрелки влево выключите контроллер (позиция "0"), 
-для проезда вправо - поставьте в позицию "М" (в тот момент, когда токоприёмник находится под серой коробкой).
-Кроме того, (например, если вы случайно переключили стрелку не туда) можно остановиться у стрелки, 
-открыть дверь водителя и нажать Ctrl+A(Ctrl+←) или Ctrl+D(Ctrl+→) (ручное переключение).
+The camera can be attached to any vehicle.
 
+To do this, approach the vehicle while in free camera mode and press the right mouse button.
 
-3) Управление с помощью джойстика
+Control will also be transferred to the selected vehicle.
 
-Управление джойстиком еще в промежуточном варианте.
-при незажатой кнопке 5:	axis x, y - поворачивать камеру
-при зажатой кнопке 5:	axis x, y, стрелки вверх/вниз - перемещать камеру
-rotation z - переключение позиций контроллера
-кнопка 1 - открыть/закрыть дверь водителя
-кнопка 2 - открыть/закрыть двери
-кнопка 3 - опустить/поднять токоприёмник
-кнопка 8 - задний ход
-кнопка 6 - переключить автоматическое и ручное управление
-кнопка 9 - закрепить/освободить камеру от трамвая
-кнопка 12- включить/выключить трамвай
+To detach the camera from a vehicle, press F9 or move more than 200 metres away.
 
+Tab - Top-down view. In this mode, you can also move the camera by holding the left mouse button and moving the mouse, attach/detach the camera from a vehicle using the right mouse button, and zoom using the mouse wheel.
 
-4) Управление троллейбусом
+Turn vehicle on/off - Y.
+Lower/raise the pantograph - T.
 
-Троллейбус управляется так же, как и трамвай. 
-Есть несколько отличий. Троллейбус управляется с помощью педалей.
-Ходовой педали соответствуют позиции контроллера М, Х1, Х2, Х3, тормозной педали - позиции Т1 и Т2. 
-Если дальше нажать тормозную педаль, включается пневматическое торможение (оно работает и при слетевших или опущенных штангах). 
-Клавишами W(↑) и S(↓) переключаются позиции педалей (позиции контроллера и пневматическое торможение). 
-Клавишами A(←) и D(→) поворачивается руль. Выравнить руль - Пробел.
-Клавишами 1, 2, 3 открываются соответственно первая, вторая и третья дверь (клавиши  G(S) и H(D) тоже работают). 
-На джойстике при незажатых кнопках 5 и 7 axis x - поворачивать руль, а камера поворачивается при зажатой кнопке 7.
-Штанги поднимаются и опускаются кнопкой T. 
-Будьте осторожны! Если штанги не дотягиваются до провода, они слетят и не будут подниматся. 
-Если при этом троллейбус остановился, то он дальше никуда не поедет! А также не застревайте на пересечках.
+Power/drive position - W (↑).
+Brake position - S (↓).
+Reverse - Backspace (the drive position and speed must both be zero).
 
-При проезде стрелок: 
-в момент прохождения стрелки для проезда вправо сбросьте ход (Alt) и не нажимайте педалей (позиция контроллера "0"), 
-для проезда влево - нажмите на ходовую педаль и пройдите на маневровой позиции.
+Coasting - Alt.
+Centre the steering wheel - Space.
 
-5) Управление авотбусом
-Режим АКП (автоматическая коробка передач):
-Клавишами Z и X (на джойстике - кнопками 7 и 8) 
-переключаются режимы коробки передач. Для переключения на/с передачи N (нейтральный), R(задний ход) 
-и P(парковка, аналог стояночного тормоза), требуется выжать "Тормоз: 100" клавишей S.
-Есть режимы P, R, N, D, 2, 1. 
-W(↑) и S(↓) изменяется положение педалей. 
-На джойстике камера поворачивается при зажатой кнопке 11. 
-Режим РТ (ручная трансмиссия):
-Клавишами Z и X (на джойстике - кнопками 7 и 8) 
-переключаются режимы коробки передач. Есть передачи: -, R, 1, 2, 3, 4, 5.
-Для переключения на передачу R (задний ход), позицию педали нужно сбросить до 0%. 
+Parking brake - V (B).
 
-Всё остальное также, как и у троллейбуса.
+Left turn signal - Q.
+Right turn signal - E (W).
+Hazard lights - O (E).
 
+Doors:
+G (S) - Driver's door.
+H (D) - All other doors.
 
-Если вы заметили неправильности или неточности в управлении трамвая, троллейбуса или автобуса, сообщите об этом.
-Много чего уже было замечено, но пока что не реализовано.
+The number keys can also be used (keys 1 through 9).
 
+Switch control mode:
+L (A) - From automatic to semi-automatic.
+M - From semi-automatic to manual.
 
-6) Настройки запуска
+## 2) Tram Controls
 
-При запуске программы можно настроить:
+The tram is controlled using a controller.
 
-• Общие настройки:
-	• Карта. Карты загружаются из файлов, их можно редактировать в редакторе.
-	• Начальное время. 
-	При выборе времени будет показано, сколько трамваев, троллейбусов и автобусов в этот момент находятся на линии, 
-	а сколько в парке (те ТС, которые уже ушли в парк и больше не выйдут на линию в этот день, 
-	не считаются и не загружаются).
-	• Переключение трамвайных и троллейбусных стрелок под током налево (если выключено, то под током направо).
-	• Язык. Дистрибутив поставляется с двумя файлами локализаций: русским и английским.
-	• Начать с автоматическим управлением. 
-	Если включено, при запуске ваш транспорт будет изначально управляться автоматически, если не включено, то в ручную.
-	• Поворачивать камеру вместе с транспортом. 
-	Если включено, камера будет поворачиваться при повороте транспорта, если не включено, камера будет только перемещаться.
+Controller positions are changed using W and S, respectively.
 
-• Настройки игроков. Здесь можно настраивать устройства управления игроков, подвижной состав и начальный маршрут. 
-Если у вас есть джойстики, можно сделать несколько игроков (экран разделится на несколько частей).
-	• Чтобы запустить игру, нужно в поле ввода ввести что-нибудь (имя игрока) и нажать кнопку Добавить. 
-	Выделите игрока в списке, чтобы настроить устройство управления, подвижной состав и начальный маршрут.
-	• Управление. Обычно здесь есть только "Клавиатура". 
-	Если подключить один или несколько джойстиков, в этом списке будут Клавиатура и названия джойстиков. 
-	Джойстик появится в списке, только если он был подключен во время запуска.
-	• Подвижной состав. ЛМ-68М - это четырёхосный вагон (Ленинградский Моторный). 
-	ЛВС-86 - это шестиосный сочленённый вагон (Ленинградский Вагон Сочленённый). 
-	"2 ЛМ-68М" и "2 ЛВС-86" означает, что это поезд из двух вагонов. ЗиУ-682 и ЗиУ-683 - это троллейбусы (Завод им. Урицкого).
-	• Маршрут и наряд. 
-	При выборе наряда транспорт появляется в том месте, где он должен быть в это время, а если выбрать "Нет",
-	транспорт появится в случайном месте (не обязательно на трассе маршрута). 
-	В списке маршрутов показываются только маршруты текущего вида транспорта (для трамвая - только трамвайные и т.д.).
-	
+Brake positions: TP, T4, T3, T2, T1.
 
-• Настройки DirectX
-	• Разрешение экрана и тип Device'а. Если выбрать "настроить", то можно будет запустить в окне или поменять разрешение игры.
-	• Обработка вершин. 
-	• Качество кривых рельсов. 
-	Это влияет на детализацию кривых рельсов и дорог (и на скорость игры). 
-	При минимальном значении кривые рельсы состоят из кусков по 1/5 радиуса (приблизительно), 
-	при максимальном - по 1/20 радиуса.
-	• Беззвучный режим.
-	• Не рисовать текст на значках остановках. 
-	Обычно на каждом значке остановки рисуется список маршрутов и их расписание (или интервалы), 
-	но это сильно увеличивает время загрузки игры.
-	• Не захватывать клавиатуру. 
-	В этом режиме будут работать все стандартные сочетания клавиш (например, Print Screen). 
-	Если клавиатура "захвачена", то работают только Alt+Tab и Ctrl+Alt+Delete.
-	• Не захватывать мышь. Это может быть полезно в оконном режиме при управлении на джойстике (можно спокойно выводить мышь за окно с игрой).
-	• Рисовать скайбокс. Скайбокс - это текстурное небо.
+Coasting position - 0.
 
-7) О кастомизации моделей
-	• Объекты хранятся в каталоге Data\Objects. 
-	Каждый объект (в т.ч. и светофор, сигнал, остановка) расположен в своей папке. Описание модели объекта производится в 
-	файле object.xml.
-	• Подвижной состав (ПС) хранится в каталоге Data\Transport. 
-	Каждая модель ПС имеет свой каталог. Описание модели производится в файле model.xml.
+Power positions: M, X1, X2, X3.
 
-8) История версий
-Основные изменения в версии 0.6.3.3.1:
-• Появилась возможность сброса привязки к транспорту на F9.
-• Добавлена ручная трансмиссия. Пока что - отдельный вид автобуса.
-• Редактор: Добавлена возможность отменить изменение с помощью сочетания клавиш.
-• Редактор: Сделан оранжевый цвет контактной сети в редакторе при её редактировании.
-• Редактор: Добавлена кнопка, открывающая новое руководство по редактору.
-• Редактор: Добавлена возможность делать скриншоты на F10 с различающимся названием.
-• Редактор: Добавлены "заготовки на будущее" - кнопки строительства КС одновременно с дорогой и рельсами и галочки "Маршрут с АХ".
-• Редактор: Реализован 3D вид с неадекватным поворотом камеры.
-• Редактор: Появилась возможность просчтёта маршрута троллейбуса с автономным ходом.
-• Редактор: Положение курсора теперь в метрах. (но в режимах редактирования оставлены километры)
-• Редактор: Подьём провода, объекта и дороги теперь возможен на 0,1 метра.
-• Редактор: Появилась возможность убирать баганные провода на колёсико мыши.
-• Появилась возможноть у ботов ездить на автономном ходу, если он конечно у троллейбуса есть.
-• Разряд аккумулятора стал настраиваемый. <charge_consumption>0.20</charge_consumption> 
+The direction of travel is changed using Backspace (only when the controller is switched off).
 
-Основные изменения в версии 0.6.3.3 (часть изменений сделал Артемий Данилин Trollebas):
-• Изменены клавиши управления, добавились новые. 
-Так же оставлена версия со старым управлением. 
-Readme обновлён - перед запуском обязательно прочтите!
-• Изменён дизайн начального окна настроек игры.
-• Редактор: Добавлена новая кнопка в панели сверху - Отменить.
-• Редактор: Дороги отображаются правильно.
-• Перевод ошибок на русский язык.
-• Дороги снова яркие в целях поддержки старых дорог из 0.6.3.1.
-• Возможность локализации текста на загрузочном экране, название окна редактора, текст на загрузочном экране редактора.
-• Изменён логотип (пока на лого карты Серговск)
-• Скриншоты теперь делаются в jpg.
+The tram has a pantograph, which can be raised and lowered using T.
 
-Основные изменения в версии 0.6.3.2:
-• Переход на звукой API XAudio2 + X3DAudio.
+When the pantograph is lowered, acceleration, electrodynamic braking and track switch operation are unavailable.
 
-Основные изменения в версии 0.6.3.1:
-• Поддержка кастомных моделей светофоров, сигналов и остановок;
-• Множество незначительных изменений и исправлений.
+The tram also has several doors.
 
-Основные изменения в версии 0.6.3:
-• Начальный этап оптимизации потребления памяти;
-• Поддержка кастомных сплайнов дорог и рельс;
-• Внедрена возможность практически полной локализации игры;
-• Множество других изменений в игре и редакторе.
+Open/close the first door - G (S).
 
-Основные изменения в версии 0.6.2.9:
-• Переход на API SlimDX;
-• Первый этап оптимизации игры;
-• Разделение рельс и трамвайной КС;
-• Множество мелких изменений.
+Open/close the remaining doors - H (D).
 
-Основные изменения в версии 0.6.2.8:
-• Переделан алгоритм расчёта скорости для безрельсового транспорта;
-• Появилась возможность добавить систему автономного хода для троллейбусов;
-• Небольшие изменения в редакторе.
+Turn the tram on/off - Y.
 
-Основные изменения в версии 0.6.2.7:
-• Исправлена ошибка, при которой многовагонные трамваи могли расцепиться на стрелке;
-• Отныне трамваи могут "видеть" друг друга;
-• Теперь при проезде троллейбусной стрелки на высокой скорости (более 25км/ч) штанги будут слетать;
-• Добавлена начальная версия "руления" мышкой для колёсного транспорта;
-• Добавлена базовая локализация внутриигровых надписей;
-• Трамваи загружаются из model.xml;
-• Небольшие изменения в редакторе.
+The turn signals are operated using Q and E (W), respectively.
 
-Основные изменения в версии 0.6.2.6:
-• Решена проблема пропуска остановок;
-• Полная совместимость с картами от предыдущих версий игры;
-• Из структуры model_tram.xml убран ненужный мусор;
-• Для трамваев добавлена система формирования списка остановок рейса;
-• Исправление списка остановок рейса: теперь в списке видны только остановки текущего вида транспорта;
-• Исправление вылета при отсутствии остановок на рейсе;
-• Добавлена начальная версия использования ботами светотехники.
+Hazard lights - O (E).
 
-Основные изменения в версии 0.6.2.5:
-• Возможность добавления многовагонных трамваев;
-• Оптимизация объектов путём добавления функции "Отбрасывать дальние объекты";
-• В игру добавлен режим карты.
+In addition to manual control, automatic control is available, allowing the tram to operate by itself.
 
-Основные изменения в версии 0.6.2.1:
-• Возможность добавления одиночных трамваев;
-• Автоматическое управление возвращено из 0.6.1.
+L (A) switches automatic control on or off, while M switches to manual control.
 
-Основные изменения в версии 0.6.2:
-• Анимированное рулевое управление;
-• Формирование списка остановок для рейса;
-• Остановка на которой могут останавливаться одновременно троллейбус и автобус;
-• Как всегда немного улучшено автоматическое управление;
-• Исправление ошибки при запуске игры с пунктом "Нет" в поле "Наряд" в стартовом окне;
-• Исправление ошибки при ручном указании времени прохождения рейса в редакторе;
-• Исправление ошибки при смене типа маршрута в редакторе;
-• Исправление ошибки при указании типа ПС "Случайный" в нарядах автобусных и троллейбусных маршрутов;
-• Исправление ошибки при создании скриншота в полноэкранном режиме.
+In automatic mode, the tram follows its assigned route.
 
-Основные изменения в версии 0.6.1:
-• Исправлен баг доступа к списку подвижного состава на панели "Наряды";
-• Исправлен баг отображения маршрутных указателей;
-• Добавлена возможность указания текстуры для наряда;
-• Добавлен пункт "Случайный" в выпадающее меню "Подвижной состав" на панели "Наряд";
-• Добавлена возможность записи скриншота по клавише F10.
+When passing track switches:
+To pass a switch to the left, switch off the controller (position "0").
 
-Основные изменения в версии 0.6:
-• Появилась возможность вставлять объекты(здания, столбы и т.п.) на карту
-• отдельные файлы model.xml для каждой модели;
-• выбор модели ПС для наряда;
-• каждый объект в своем каталоге;
-• в стартовом окне при выборе ПС список маршрутов соответствует типу ПС.
-• Улучшено автоматическое управление автобусом и троллейбусом.
+To pass a switch to the right, set the controller to position "M" (at the moment when the pantograph is beneath the grey control box).
 
-Основные изменения в версии 0.5:
-• Требуемая версия Microsoft .NET Framework теперь 2.0
-• Полностью изменилась структура рельсов и маршрутов, появились расписания
-• Появились дороги, мосты, светофоры
-• Появились троллейбусы и автобусы
-• Города загружаются полностью из файлов
-• Модели троллейбусов и автобусов тоже загружаются из файла (но редактировать его можно только вручную)
-• Редактор может почти полностью редактировать карты
-• Огромное количество других изменений
+Alternatively, if you accidentally switch a track switch in the wrong direction, you can stop beside it, open the driver's door and press Ctrl+A (Ctrl+←) or Ctrl+D (Ctrl+→) to operate the switch manually.
 
-Основные изменения в версии 0.4:
-• У вагонов появились остальные двери, окна, боковой маршрутный указатель
-• Появились вагоны ЛМ-68М
-• Добавлены столбы с остановками, вагон ЛВС-89, а также (по заявкам) прицепной вагон "ЛП-83" в сцепке с ЛМ-68М
-• Управление стало немного ближе к реальности
-• Появилась возможность перейти к управлению любого другого трамвая
-• Существенно изменилась структура рельсов
-• Стрелки теперь переключаются более правдоподобно, их положение видимо
-• Появились фары и указатели поворотов
-• Ускорена производительность
-• Появился редактор, который может только просматривать карты
+## 3) Joystick Controls
 
-Основные изменения в версии 0.3:
-• Появились новые настройки, появилась поддержка нескольких игроков, управления джойстиком
-• Изменились некоторые форматы файлов, настройки теперь сохраняются в ini файлах
-• Появился экран загрузки, загрузка объектов существенно ускорена
-• Улучшилось закрепление камеры на трамваях
-• Изменилось управление и изменения скорости
-• У трамваев появились 2 окна, 2 двери, маршрутный указатель и сочленение
-• В городке появился новый маршрут - "А" и новое кольцо для него
-• Улучилось измерение времени
-• Изменилось время стоянки на конечной (в зависимости от времени последнего отправления)
+Joystick support is still in an intermediate state.
 
-Основные изменения в версии 0.2:
-• Появилась контактная сеть и токоприёмники у трамваев
-• Существенно ускорена производительность (особенно при большом количестве трамваев)
-• Изменилось управление
-• Появились поезда из двух вагонов
-• Улучшено движение и поворот камеры относительно трамвая
-• Новое звуковое окружение
+With button 5 released:
+axis x, y - Rotate the camera.
 
+With button 5 held:
+axis x, y, Up/Down arrows - Move the camera.
 
-9) Авторы моделей и текстур
+rotation z - Change controller positions.
 
-• Автор моделей троллейбуса ЗиУ-682 и ЗиУ-683: Денис (denisdolgushev@narod.ru, www.mafiadenis.narod.ru)
-• Автор модели автобуса ЛиАЗ-6212: Denis, Lexan
-• Автор модели автобуса ЛиАЗ-5256: ???
-• Автор модели автобуса Паз-32051: Wall-E, LekSTR
-• Автор модели автобуса Паз-4234: Himmel
-• Автор моделей трамваев ЛВС-86 и ЛМ-68М: 71-630; конвертация: Олег Хлюпин
-• Автор модели ЗиУ-682В0А неизвестен.
-Эти модели были немножко изменены.
+Button 1 - Open/close the driver's door.
 
-• Все остальные модели созданы автором игры.
+Button 2 - Open/close the doors.
 
-Вы можете предоставить для игры свои модели и текстуры, а также звуки.
+Button 3 - Lower/raise the pantograph.
 
+Button 8 - Reverse.
 
-10) Создатели игры
+Button 6 - Switch between automatic and manual control.
 
-Эту игру создал Сластенин Саша.
-Домашняя страничка : sashaslastenin.narod.ru
-Начиная с версии 0.6 игру разрабатывает Николин Андрей.
-C версии 0.6.2.1 игру разрабатывает Пермяков Сергей.
-Версию 0.6.3.3 и 0.6.3.3.1 разработал Артемий Данилин Trollebas на основе наработок 151 билда игры.
+Button 9 - Attach/detach the camera from the tram.
 
-Официальный сайт по игре (умер): https://trancity.ucoz.ru , Группа разработки Артемия Данилина: https://vk.com/trancity_sergovsk, 
-Живая беседа по Trancity: https://vk.me/join/jUGhz9zx_O2OK5StDgDJ6Bbn4CGZI97LFdc= 
-Живая группа по Trancity: https://vk.com/club197412165
+Button 12 - Turn the tram on/off.
+
+## 4) Trolleybus Controls
+
+The trolleybus is controlled in the same way as the tram.
+
+There are a few differences. The trolleybus is controlled using pedals.
+
+The accelerator pedal corresponds to controller positions M, X1, X2 and X3. The brake pedal corresponds to positions T1 and T2.
+
+Pressing the brake pedal further activates pneumatic braking (which also works when the trolleybus poles have come off the wires or are lowered).
+
+The W (↑) and S (↓) keys change the pedal positions (controller positions and pneumatic braking).
+
+The A (←) and D (→) keys turn the steering wheel.
+
+Centre the steering wheel - Space.
+
+Keys 1, 2 and 3 open the first, second and third doors, respectively (G (S) and H (D) also work).
+
+When using a joystick, with buttons 5 and 7 released, axis X controls the steering wheel. The camera can be rotated by holding button 7.
+
+The trolleybus poles are raised and lowered using T.
+
+**Be careful!** If the poles cannot reach the overhead wire, they will come off and cannot be raised again.
+
+If the trolleybus stops in this situation, it will not be able to move any further!
+
+Also, avoid getting stuck at intersections.
+
+When passing trolleybus switches:
+
+At the moment of passing a switch to the right, release the accelerator (Alt) and do not press either pedal (controller position "0").
+
+To pass a switch to the left, press the accelerator and pass through using the manoeuvring power position.
+
+## 5) Bus Controls
+
+**Automatic Transmission (AT) Mode:**
+
+The transmission modes are changed using Z and X (buttons 7 and 8 on a joystick).
+
+To shift into or out of N (Neutral), R (Reverse) or P (Park, equivalent to the parking brake), you must apply "Brake: 100" using the S key.
+
+Available modes: P, R, N, D, 2, 1.
+
+W (↑) and S (↓) change the pedal positions.
+
+When using a joystick, the camera can be rotated by holding button 11.
+
+**Manual Transmission (MT) Mode:**
+
+The transmission modes are changed using Z and X (buttons 7 and 8 on a joystick).
+
+Available gears: -, R, 1, 2, 3, 4, 5.
+
+To shift into R (Reverse), the accelerator pedal must be released to 0%.
+
+All other controls work in the same way as for the trolleybus.
+
+If you notice any errors or inaccuracies in the controls for trams, trolleybuses or buses, please report them.
+
+Many issues have already been identified, but have not yet been implemented or fixed.
+
+## 6) Startup Settings
+
+When launching the program, you can configure the following settings:
+
+• **General Settings:**
+
+	• Map. Maps are loaded from files and can be edited using the editor.
+
+	• Starting Time.
+	When selecting a starting time, the game displays how many trams, trolleybuses and buses are currently in service and how many are in the depot.
+	Vehicles that have already returned to the depot and will not enter service again that day are not counted or loaded.
+
+	• Switch trolleybus and tram switches to the left while under power (if disabled, switches are operated to the right while under power).
+
+	• Language. The distribution includes two localisation files: Russian and English.
+
+	• Start with Automatic Control.
+	If enabled, your vehicle will initially be controlled automatically when the game starts. If disabled, it will be controlled manually.
+
+	• Rotate Camera with Vehicle.
+	If enabled, the camera rotates together with the vehicle. If disabled, the camera only follows the vehicle's position.
+
+• **Player Settings.** Here you can configure each player's control device, rolling stock and starting route.
+
+	If you have joysticks, you can create multiple players (the screen will be divided into several sections).
+
+	• To start the game, enter something (a player name) in the input field and click the Add button.
+	Select a player from the list to configure their control device, rolling stock and starting route.
+
+	• Controls. Normally, only "Keyboard" is available here.
+	If one or more joysticks are connected, the list will contain both Keyboard and the names of the joysticks.
+	A joystick will only appear in the list if it was connected when the game was launched.
+
+	• Rolling Stock. LM-68M is a four-axle tram car (Leningrad Motor Car).
+	LVS-86 is a six-axle articulated tram car (Leningrad Articulated Car).
+	"2 LM-68M" and "2 LVS-86" mean a train consisting of two cars.
+	ZiU-682 and ZiU-683 are trolleybuses (Uritsky Plant).
+
+	• Route and Schedule.
+	When a schedule is selected, the vehicle appears at the location where it should be at the selected time.
+	If "None" is selected, the vehicle appears at a random location (not necessarily on its route).
+	Only routes matching the currently selected vehicle type are displayed in the route list (for trams, only tram routes, etc.).
+
+• **DirectX Settings**
+
+	• Screen Resolution and Device Type. Selecting "Configure" allows you to run the game in windowed mode or change the game's resolution.
+
+	• Vertex Processing.
+
+	• Curved Rail Quality.
+	This affects the detail level of curved rails and roads (and the game's performance).
+	At the minimum setting, curved rails consist of segments approximately 1/5 of the radius in length.
+	At the maximum setting, they consist of segments approximately 1/20 of the radius in length.
+
+	• Silent Mode.
+
+	• Do Not Draw Text on Stop Signs.
+	Normally, each stop sign displays a list of routes and their timetables (or service intervals), but this significantly increases loading time.
+
+	• Do Not Capture Keyboard.
+	In this mode, all standard keyboard shortcuts will work (for example, Print Screen).
+	If the keyboard is captured, only Alt+Tab and Ctrl+Alt+Delete will work.
+
+	• Do Not Capture Mouse. This can be useful in windowed mode when using a joystick (you can freely move the mouse pointer outside the game window).
+
+	• Draw Skybox. A skybox is a textured sky.
+
+## 7) Customising Models
+
+	• Objects are stored in the Data\Objects directory.
+	Each object (including traffic lights, signals and stops) is located in its own folder. The object model is described in the object.xml file.
+
+	• Rolling stock is stored in the Data\Transport directory.
+	Each rolling stock model has its own directory. The model is described in the model.xml file.
+
+## 8) Version History
+
+### Main changes in version 0.6.3.3.1:
+
+• Added the ability to detach the camera from a vehicle using F9.
+• Added manual transmission. For now, this is available as a separate bus type.
+• Editor: Added the ability to undo changes using a keyboard shortcut.
+• Editor: Overhead wires are now displayed in orange while being edited.
+• Editor: Added a button that opens the new editor manual.
+• Editor: Added the ability to take screenshots using F10, with unique filenames.
+• Editor: Added preliminary features for future development: buttons for building overhead wires together with roads and rails, and a "Route with Autonomous Running" checkbox.
+• Editor: Implemented 3D viewing mode, although camera rotation is still unreliable.
+• Editor: Added the ability to calculate trolleybus routes with autonomous running.
+• Editor: Cursor coordinates are now displayed in metres (kilometres are still used in editing modes).
+• Editor: Wires, objects and roads can now be raised or lowered in increments of 0.1 metres.
+• Editor: Added the ability to remove bugged wires using the mouse wheel button.
+• AI vehicles can now use autonomous running, provided the trolleybus supports it.
+• Battery discharge can now be configured:
+<charge_consumption>0.20</charge_consumption>
+
+### Main changes in version 0.6.3.3 (some changes made by Artemiy Danilin, Trollebas):
+
+• Control keys have been changed and new ones have been added.
+The old control scheme is also still available in a separate version.
+The Readme has been updated - please read it before launching the game!
+
+• Redesigned the game's startup settings window.
+• Editor: Added a new "Undo" button to the top toolbar.
+• Editor: Roads are now displayed correctly.
+• Error messages translated into Russian.
+• Roads are bright again to maintain compatibility with older roads from version 0.6.3.1.
+• Added support for localising text on the loading screen, the editor window title and the editor loading screen.
+• Changed the logo (currently using the logo from the Sergovsk map).
+• Screenshots are now saved in JPG format.
+
+### Main changes in version 0.6.3.2:
+
+• Switched to the XAudio2 + X3DAudio sound API.
+
+### Main changes in version 0.6.3.1:
+
+• Support for custom traffic light, signal and stop models;
+• Numerous minor changes and fixes.
+
+### Main changes in version 0.6.3:
+
+• Initial memory usage optimisation;
+• Support for custom road and rail splines;
+• Implemented the ability to localise almost the entire game;
+• Numerous other changes to the game and editor.
+
+### Main changes in version 0.6.2.9:
+
+• Switched to the SlimDX API;
+• First stage of game optimisation;
+• Rails and tram overhead wires separated;
+• Numerous minor changes.
+
+### Main changes in version 0.6.2.8:
+
+• Reworked the speed calculation algorithms for non-rail vehicles;
+• Added the ability to implement an autonomous running system for trolleybuses;
+• Minor editor changes.
+
+### Main changes in version 0.6.2.7:
+
+• Fixed a bug that could cause multi-car trams to become uncoupled at track switches;
+• Trams can now detect one another;
+• Trolleybus poles will now come off the wires when passing a trolleybus switch at high speed (over 25 km/h);
+• Added an initial version of mouse steering for wheeled vehicles;
+• Added basic localisation of in-game text;
+• Trams are now loaded from model.xml;
+• Minor editor changes.
+
+### Main changes in version 0.6.2.6:
+
+• Fixed the problem of stops being skipped;
+• Full compatibility with maps from previous game versions;
+• Removed unnecessary data from the model_tram.xml structure;
+• Added a system for generating a list of stops for tram runs;
+• Fixed the run stop list: only stops relevant to the current vehicle type are now displayed;
+• Fixed a crash occurring when a run had no stops;
+• Added an initial version of AI vehicle lighting.
+
+### Main changes in version 0.6.2.5:
+
+• Added support for multi-car trams;
+• Object optimisation through the addition of the "Cull Distant Objects" function;
+• Added Map Mode to the game.
+
+### Main changes in version 0.6.2.1:
+
+• Added support for single-car trams;
+• Automatic control restored from version 0.6.1.
+
+### Main changes in version 0.6.2:
+
+• Animated steering;
+• Generation of a stop list for each run;
+• Stops where trolleybuses and buses can stop simultaneously;
+• Further improvements to automatic control;
+• Fixed an error when starting the game with "None" selected in the "Schedule" field in the startup window;
+• Fixed an error when manually specifying run travel times in the editor;
+• Fixed an error when changing route types in the editor;
+• Fixed an error when specifying the vehicle type as "Random" in bus and trolleybus schedules;
+• Fixed an error when taking screenshots in fullscreen mode.
+
+### Main changes in version 0.6.1:
+
+• Fixed a bug preventing access to the rolling stock list in the "Schedules" panel;
+• Fixed a bug affecting the display of route destination signs;
+• Added the ability to specify a texture for a schedule;
+• Added a "Random" option to the "Rolling Stock" drop-down menu in the "Schedule" panel;
+• Added the ability to take screenshots using F10.
+
+### Main changes in version 0.6:
+
+• Added the ability to place objects (buildings, poles, etc.) on the map;
+• Separate model.xml files for each model;
+• Ability to select the rolling stock model for a schedule;
+• Each object now has its own directory;
+• In the startup window, the route list now corresponds to the selected vehicle type;
+• Improved automatic control for buses and trolleybuses.
+
+### Main changes in version 0.5:
+
+• Required Microsoft .NET Framework version changed to 2.0;
+• Rail and route structures completely redesigned; timetables introduced;
+• Roads, bridges and traffic lights introduced;
+• Trolleybuses and buses introduced;
+• Cities are now loaded entirely from files;
+• Trolleybus and bus models are also loaded from files (although these files can only be edited manually);
+• The editor can now edit almost all aspects of maps;
+• A huge number of other changes.
+
+### Main changes in version 0.4:
+
+• Tram cars gained additional doors, windows and side destination signs;
+• LM-68M tram cars introduced;
+• Added stop poles, the LVS-89 tram, and (following user requests) the LP-83 trailer car coupled to the LM-68M;
+• Controls became somewhat more realistic;
+• Added the ability to switch to controlling any other tram;
+• Rail structure significantly redesigned;
+• Switches now change position more realistically, and their position is visible;
+• Headlights and turn signals introduced;
+• Improved performance;
+• Introduced an editor that could only view maps.
+
+### Main changes in version 0.3:
+
+• Added new settings, support for multiple players and joystick controls;
+• Some file formats were changed, and settings are now saved in INI files;
+• Added a loading screen, and object loading was significantly accelerated;
+• Improved camera attachment to trams;
+• Changed the controls and speed adjustment system;
+• Trams gained two windows, two doors, a destination sign and an articulation joint;
+• A new route, "A", and a new loop for it were added to the town;
+• Improved time measurement;
+• Changed the layover time at terminus stops depending on the time of the last departure.
+
+### Main changes in version 0.2:
+
+• Added overhead wires and pantographs for trams;
+• Significantly improved performance (especially when many trams are present);
+• Changed the controls;
+• Added two-car trains;
+• Improved movement and camera rotation relative to the tram;
+• New sound environment.
+
+## 9) Model and Texture Authors
+
+• Author of the ZiU-682 and ZiU-683 trolleybus models: Denis (denisdolgushev@narod.ru, www.mafiadenis.narod.ru)
+• Authors of the LiAZ-6212 bus model: Denis, Lexan
+• Author of the LiAZ-5256 bus model: ???
+• Authors of the PAZ-32051 bus model: Wall-E, LekSTR
+• Author of the PAZ-4234 bus model: Himmel
+• Author of the LVS-86 and LM-68M tram models: 71-630; conversion by Oleg Khlyupin
+• Author of the ZiU-682V0A model: Unknown.
+
+These models have been modified slightly.
+
+• All other models were created by the game's developer.
+
+You are welcome to contribute your own models, textures and sounds to the game.
+
+## 10) Game Developers
+
+The game was originally created by Sasha Slastenin.
+
+Homepage: sashaslastenin.narod.ru
+
+Starting with version 0.6, the game was developed by Andrey Nikolin.
+
+Starting with version 0.6.2.1, the game was developed by Sergey Permyakov.
+
+Versions 0.6.3.3 and 0.6.3.3.1 were developed by Artemiy Danilin (Trollebas), based on the work from game build 151.
+
+Official game website (no longer active): https://trancity.ucoz.ru
+
+Artemiy Danilin's development group: https://vk.com/trancity_sergovsk
+
+Active Trancity discussion: https://vk.me/join/jUGhz9zx_O2OK5StDgDJ6Bbn4CGZI97LFdc=
+
+Active Trancity group: https://vk.com/club197412165
