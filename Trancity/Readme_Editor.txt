@@ -1,247 +1,331 @@
-﻿Прочитайте меня! Это руководство по Редактору Trancity (Transedit).
+# Read Me! Trancity Editor (Transedit) Manual
 
-0) Установка и запуск
+## 0) Installation and Launch
 
-Установка осуществляется путём распаковки содержимого архива в любое удобное место.
-Обращаю внимание: запуск игры напрямую из архива приведёт к непредсказуемым ошибкам!
+Installation is performed by extracting the contents of the archive to any convenient location.
 
-Минимальные требования для запуска игры:
-• Windows XP или выше;
-• .NET Framework: 2.0 (только для Windows XP) или 3.5 SP1 (для более новых ОС Windows);
-• Последний DirectX 9.0c (Jun 2010);
-• SlimDX Runtime для .NET 2.0 (скачать можно здесь: https://code.google.com/archive/p/slimdx/downloads);
+**Please note:** Running the game directly from the archive may result in unpredictable errors!
 
-1) Основная информация
+Minimum system requirements:
+• Windows XP or later;
+• .NET Framework: 2.0 (Windows XP only) or 3.5 SP1 (newer Windows versions);
+• Latest DirectX 9.0c (June 2010);
+• SlimDX Runtime for .NET 2.0 (available here: https://code.google.com/archive/p/slimdx/downloads);
 
-При запуске у вас будет 3D режим просмотра. Чтобы его сменить на вид сверху (именуется "режим просмотра"), нажмите Ctrl+Tab. 
-Редактор способен редактировать карты. В нём можно строить спаины в виде дорог или рельс, 
-устанавливать на сплаины светофоры и сигналы, создавать маршруты по сплаинам, парки транспорта.
-Так же возможна прокладка как тролелйбусной контактной сети, так и трамвайной. Можно устанавливать объекты. Основные координаты указа-
-ны в метрах для удобства редактирования текстовым редактором .city файла.
+## 1) General Information
 
-Управление в редакторе осущевствляется с помощью клавиш и их сочетаний.
+When you start the editor, you will be presented with a 3D viewing mode. To switch to the top-down view (referred to as "Map Mode"), press Ctrl+Tab.
 
-2) Основные:
-• A/Z - В режиме просмотра поворачивает карту. Пока не работает с остановками, светофорами и сигналами, объектами. Рендер повёрнутых 
-сплаинов пока неадекватен. При сохранении карты угол поворота карты не сохраняется и не запоминается при следующем запуске.
-• Q - вернуть карту в начальное положение после её поворота.
-• Ctrl - При создании кривых сплайнов ведёт сплайн по радиусу угла поворота. При создании контактной сети выравнивает её.
-• Ctrl+S - Сохранить карту.
-• Ctrl+Tab - Сменить режим просмотра на 3D-режим. Управление поворотом камеры на данный момент неадекватное.
-• Ctrl+W - Смена режим просмотра на режим карты. Не предназначен для 3D вида.
-• Ctrl+NumPlus и Ctrl+NumMinus в режиме просмотра изменяют масштаб.
-• Ctrl+U - Отменить последнее действие. Не работает на изменения в GUI (маршруты, наряды).
-• Shift - При создании контактной сети и сплайнов размещает их по специальной сетке 1м.
+The editor allows you to edit maps. You can build splines in the form of roads or rails, place traffic lights and signals on splines, create routes along splines, and set up vehicle depots.
 
+You can also build both trolleybus and tram overhead wire networks. Various objects can be placed on the map. The main coordinates are specified in metres, making it easier to edit .city files using a text editor.
 
-3) Создание сплайнов (дорог и рельс):
-Для создания сплайна потребуется выбрать пункт "Рельсы и дороги". Теперь выбираем дороги или рельсы, при выборе дороги будет высвечи-
-ваться соответствующая иконка. Переходим к их созданию.
-Для создания прямого участка выбирайте прямую рельсу. Можно создать по сетке 1м по клавише Shift. Кликаем по земле левой кнопкой мыши,
-появилось синее удлиняющееся выделение, что и есть наш сплайн. Следить за его длинной можно в значении "l:". После того, как была 
-выбрана нужная длина, нажмите левую кнопку мыши ещё раз. Сплайн создался. 
-Для присоединения следующего сплайна требуется его подвести к существующему и проделать те же самые действия.
-Для создания кривого сплайна, действия почти идентичны, повернуть вторую часть сплайна можно с помощью клавиш A/Z.
-Поднимать сплайны на D/C. Расширить или сузить ширину у дорог можно на S/X.
-Для того, чтобы ваш поворот был хорошим, можно зажать клавишу Ctrl, позволяющая строить поворот без выпуклостей наружу по
-определённому радиусу или делать расширение/сужение дороги прямым.
-НЕ ЗАБЫВАЙТЕ СОЕДИНЯТЬ СВОИ СПЛАЙНЫ! Если не соеденить, маршруты просто не проложутся по сплайнам. 
-На месте остановок нужно обрезать сплайны, чтобы ПС не останавливался, к примеру, вначале перекрёстка.
-Если вам надо выбрать сплайн, но не удалить, нажмите галочку "Режим выбора". Удаляются сплайны левой кнопкой мыши.
+The editor is controlled using keyboard keys and key combinations.
 
-4) Создание контактной сети:
-Для создания контактной сети выберете пункт "Контактная сеть".
-Для создания троллейбусной выберете значёк с текстом "Троллейбусная КС". Для трамвайной выберете цифру 1.
-Контактная сеть строится почти аналогично прямым сплайнам, отличия в том, что для ровной прокладки КС нужно зажимать клавишу Ctrl,
-а повернуть можно с помощью клавиш A/Z, поднимать D/C. Удалить участок КС можно как левой кнопкой мыши, а если вам попался багганный
-троллейбусный, то для этого можно воспользоваться нажатием на колёсико мыши.
-Стрелки на троллейбусной контактной сети стройте аккуратно, немного оттянув в бок от цетрального провода. Стрелка не должна быть 
-огромной, а так, чтобы пройти и забыть.
-Трамвайную КС старайтесь делать либо небольшим зиг-загом, либо прямой. На поворотах особо не отклоняйте КС.
-(P.S. Трамвайную КС можно использовать как тросы для РусТролла)
+## 2) Basic Controls
 
-5) Создание парка:
-Для создания парков транспорта выберете пункт "Парки". Изначально в новосозданном мире будет парк с названием "Парк". 
-Название сменяемо. Чтобы создать условия для отстоя транспорта в парке, нужно выбрать специальные сплайны. Сначала устанавливаем 
-въезд ЛКМом по нужному сплайну, сплайн въезда будет зелёного цвета. Затем устанавливаем выезд, будет выделен красным цветом. После, 
-можно выбрать "Пути стоянки" выделить те участки, на которых будут отстаиваться транспорт.
-Парковые рейсы начинать и заканчивать на выезде и въезде соотственно.
+• A/Z - In Map Mode, rotates the map. This feature does not currently work correctly with stops, traffic lights, signals or objects. The rendering of rotated splines is also currently incorrect. The map's rotation angle is not saved when the map is saved and is not remembered when the editor is launched again.
 
-6) Создание остановки:
-Для создания остановочных пунктов транспорта выберете пункт "Остановки". Далее устанавливаем остановку на отдельнй сплайн (то есть, не
-в притык перекрёсткам и не на огромную чать дороги. Если остановка установлена на рельсы, галочки трогать не надо, если на автолорогу,
-то снимаем галочку с Трамвая, галочки на Автобус и Троллейбус поставятся сами. Далее меняем название остановки, если нет идей, то 
-просто нумеруем, чтобы не спутать впоследствии. Маршруты на самой остановке прописывать не надо, если их много - можно поменять модель
-остановки. Перемещение остановок работоспособно. 
-Пропись новых сплайнов на остановке работает неадекватно, новый сплайн, не перемещая остановку, не работает и маршруты его не видят.
+• Q - Resets the map to its original position after rotation.
 
-7) Создание светофора и 8) сигнала пока описано не будет. • S/X - В режиме постройки светофоров изменяют его положение относительно 
-дороги.
+• Ctrl - When creating curved splines, keeps the spline along the radius of the turn. When creating overhead wires, helps align them.
 
-9) Создание маршрута:
-Для создания маршрута потребуется выбрать пункт "Маршруты" и нажать кнопку "Добавить рейс". Далее ищем конечную маршрута и оттуда
-начинаем прокладку маршрута, выеделяя сплайны левой кнопкой мыши. Чтобы не выделять каждый сплайн, можно нажать клавишу Z, позволяющую при прокладке автоматически дойти
-до первого перекрёства или разветвления и телепортировать туда камеру. После того, как вы проложили почти весь маршрут, закончите его
-на сплаине, откуда начали маршрут.
-Парковый рейс отличается тем, что начальный пункт - это выезд из парка. Если была установлена галочка "В парк", то при следовании у ТС
-(транспортного средства) будет установлена табличка "В ПАРК" и его конечным пунктом будет вьезд в парк.
-В игре есть возможность как автоматического просчёта времени, так и ручного, когда вы сами обкатываете маршрут, но всегда следите 
-за тем, что если это трамвайный или троллейбусный маршруты, всегда имели на всём своём протяжении контактную сеть(актуально для
-0.6.3.1).
+• Ctrl+S - Save the map.
 
-10) Создание наряда
-Наряд - расписание движения на отдельном маршруте. Чтобы открыть меню нарядов, нужно выбрать любой маршрут и нажать на галочку 
-"Показать наряды". После, если нет наряда, создаём его. Обязательно указываем парк приписки, и обязательно тот, для какого ТС он пред-
-назначен. К примеру, прописывать трамвайный парк на троллейбусном или автобусном маршруте глупо и бессмысленно.
-Далее добавляем рейсы. Время отправления можно указать любое возможное, от 00:00 до 23:59. Трассу рейса можно выбрать любую существую-
-щую на маршрутею Время прибытия будет согласно рассчитано-
-му самой игрой или вами прибавленное "Время в пути", указанному в рейсе. Так же возможно ограничить выбор для ботов на маршрут, уста-
-новив соответственно любой ТС, присутствующей у вас.
+• Ctrl+Tab - Switches to 3D viewing mode. Camera rotation controls are currently unreliable.
 
-11) Создание объектов
-В виде объекта можно загрузить любую модель, будь это какой-либо дом, инфрастуктура контактной сети и много чего ещё. Чтобы открыть
-меню объектов, выберете пункт "Объекты". На данный момент в сборке версии доступно 3 дома Building с разными цветами окраски. Выбрав
-один из объектов, его можно установить в мир, нажав на кнопку "Добавить объект" и выбрав ему местоположение. Объекту будет присвоен 
-номер (Obj x). Повернуть объект можно как клавишами A/Z, так и Ctrl+← и Ctrl+→. Поднять объект - D/C, Ctrl + D/C - подьём на 0,1 метра.
+• Ctrl+W - Switches to Map Mode. This mode is not intended for 3D viewing.
 
-12) 
+• Ctrl+NumPlus and Ctrl+NumMinus - Zoom in and out in Map Mode.
 
+• Ctrl+U - Undo the last action. Does not work with changes made in the GUI (routes, schedules).
 
+• Shift - When creating overhead wires and splines, places them along a special 1-metre grid.
 
-8) История версий
+## 3) Creating Splines (Roads and Rails)
 
-Основные изменения в версии 0.6.3.3.1:
-• Редактор: Добавлена возможность отменить изменение с помощью сочетания клавиш.
-• Редактор: Сделан оранжевый цвет контактной сети в редакторе при её редактировании.
-• Редактор: Добавлена кнопка, открывающая новое руководство по редактору.
-• Редактор: Добавлена возможность делать скриншоты на F10 с различающимся названием.
-• Редактор: Добавлены "заготовки на будущее" - кнопки строительства КС одновременно с дорогой и рельсами и галочки "Маршрут с АХ".
-• Редактор: Реализован 3D вид с неадекватным поворотом камеры.
-• Редактор: Появилась возможность просчтёта маршрута троллейбуса с автономным ходом.
-• Редактор: Положение курсора теперь в метрах. (но в режимах редактирования оставлены километры)
-• Редактор: Подьём провода, объекта и дороги теперь возможен на 0,1 метра.
-• Редактор: Появилась возможность убирать баганные провода на колёсико мыши.
+To create a spline, select the "Rails and Roads" section. Then choose either roads or rails. When selecting a road, the corresponding icon will be displayed. You can now start creating splines.
 
-Основные изменения в версии 0.6.3.3 (часть изменений сделал Артемий Данилин Trollebas):
-• Редактор: Добавлена новая кнопка в панели сверху - Отменить.
-• Редактор: Дороги отображаются правильно.
-• Перевод ошибок на русский язык.
-• Дороги снова яркие в целях поддержки старых дорог из 0.6.3.1.
-• Возможность локализации текста на загрузочном экране, название окна редактора, текст на загрузочном экране редактора.
-• Изменён логотип (пока лого карты Серговск)
-• Скриншоты теперь делаются в jpg.
+To create a straight section, select a straight rail or road spline. You can use the 1-metre grid by holding Shift. Click on the ground with the left mouse button. A blue selection that extends as you move the mouse will appear. This is your spline. Its length is displayed next to "l:". Once you have selected the desired length, click the left mouse button again. The spline will be created.
 
-Основные изменения в версии 0.6.3.2:
-•  Переделаны алгоритмы создания и отрисовки сплайнов (исправлено освещение, убраны лишние полигоны).
+To connect another spline, move it towards an existing spline and repeat the same procedure.
 
-Основные изменения в версии 0.6.3.1:
-• Поддержка кастомных моделей светофоров, сигналов и остановок;
-• Редактор: улучшена локализация;
-• Редактор: возможность изменить отклонение сигнала сигнальной системы;
-• Редактор: возможность изменить высоту светофора и сигнала сигнальной системы;
-• Редактор: возможность изменить дистанцию между коробкой и трамвайной стрелкой;
-• Редактор: возможность выделять объекты на карте мышкой;
+Creating a curved spline works in almost the same way. You can rotate the second part of the spline using the A/Z keys.
 
-Основные изменения в версии 0.6.3:
-• Начальный этап оптимизации потребления памяти;
-• Поддержка кастомных сплайнов дорог и рельс;
-• Внедрена возможность практически полной локализации игры;
-• Исправлено некорректное обесточивание проводов в редакторе;
-• Исправлен вылет при расчёте трамвайного рейса в редакторе;
-• Исправлена блокировка функционала панели объектов в редакторе;
-• Исправлены функции редактора "Проверить стыки" и "Найти минимальный радиус кривой";
-• Исправлено проигрывание системных звуков в редакторе;
-• Исправлено обновление списка остановок рейса в редакторе.
+Raise or lower splines using D/C. Adjust the width of roads using S/X.
 
-Основные изменения в версии 0.6.2.9:
-• Переход на API SlimDX;
-• Первый этап оптимизации игры;
-• Разделение рельс и трамвайной КС;
-• Редактор: исправлена ошибка отрицательного индекса остановки, связанная с некорректным сохранением списка остановок рейса;
-• Редактор: исправлена кнопка "Обновить все остановки рейсов";
-• Исправлен редкий вылет "Функция не поддерживает значения с плавающей точкой";
+To make smooth turns, you can hold Ctrl. This allows you to create turns with a specific radius without outward bulges. It can also be used to make road widening or narrowing sections straight.
 
-Основные изменения в версии 0.6.2.8:
-• Переделан алгоритм расчёта скорости для безрельсового транспорта;
-• Появилась возможность добавить систему автономного хода для троллейбусов;
-• Небольшие изменения в редакторе.
+**DO NOT FORGET TO CONNECT YOUR SPLINES!** If they are not connected, routes will not be able to follow them.
 
-Основные изменения в версии 0.6.2.7:
-• Небольшие изменения в редакторе.
+At stop locations, you should split the splines so that vehicles do not stop, for example, right at the beginning of an intersection.
 
-Основные изменения в версии 0.6.2.6:
-• Решена проблема пропуска остановок;
-• Полная совместимость с картами от предыдущих версий игры;
-• Для трамваев добавлена система формирования списка остановок рейса;
+If you want to select a spline without deleting it, enable the "Selection Mode" checkbox. Splines are deleted by clicking them with the left mouse button.
 
-Основные изменения в версии 0.6.2.5:
-• Возможность добавления многовагонных трамваев;
-• Оптимизация объектов путём добавления функции "Отбрасывать дальние объекты";
-• В игру добавлен режим карты.
+## 4) Creating Overhead Wire Networks
 
-Основные изменения в версии 0.6.2.1:
-• Возможность добавления одиночных трамваев;
-• Автоматическое управление возвращено из 0.6.1.
+To create an overhead wire network, select the "Overhead Wires" section.
 
-Основные изменения в версии 0.6.2:
-• Формирование списка остановок для рейса;
-• Остановка на которой могут останавливаться одновременно троллейбус и автобус;
-• Исправление ошибки при ручном указании времени прохождения рейса в редакторе;
-• Исправление ошибки при смене типа маршрута в редакторе;
-• Исправление ошибки при указании типа ПС "Случайный" в нарядах автобусных и троллейбусных маршрутов;
+To create trolleybus wires, select the icon labelled "Trolleybus Overhead Wires". For tram wires, select the number 1.
 
-Основные изменения в версии 0.6.1:
-• Добавлена возможность указания текстуры для наряда;
-• Добавлен пункт "Случайный" в выпадающее меню "Подвижной состав" на панели "Наряд";
+Overhead wires are created in almost the same way as straight splines. The differences are that you need to hold Ctrl to keep the wires level, use A/Z to rotate them, and D/C to raise or lower them.
 
-Основные изменения в версии 0.6:
-• Появилась возможность вставлять объекты(здания, столбы и т.п.) на карту
-• Отдельные файлы model.xml для каждой модели;
-• Выбор модели ПС для наряда;
-• Каждый объект в своем каталоге;
+A section of overhead wire can be deleted using the left mouse button. If you encounter a bugged trolleybus wire section, you can also try deleting it by clicking the mouse wheel (middle mouse button).
 
-Основные изменения в версии 0.5:
-• Требуемая версия Microsoft .NET Framework теперь 2.0
-• Полностью изменилась структура рельсов и маршрутов, появились расписания
-• Появились дороги, мосты, светофоры
-• Появились троллейбусы и автобусы
-• Города загружаются полностью из файлов
-• Модели троллейбусов и автобусов тоже загружаются из файла (но редактировать его можно только вручную)
-• Редактор может почти полностью редактировать карты
-• Огромное количество других изменений
+Build trolleybus overhead wire junctions carefully, moving them slightly to the side of the main wire. The junction should not be excessively large; it should simply allow the trolleybus to pass through.
 
-Основные изменения в версии 0.4:
-• Появились вагоны ЛМ-68М
-• Добавлены столбы с остановками, вагон ЛВС-89, а также (по заявкам) прицепной вагон "ЛП-83" в сцепке с ЛМ-68М
-• Существенно изменилась структура рельсов
-• Стрелки теперь переключаются более правдоподобно, их положение видимо
-• Ускорена производительность
-• Появился редактор, который может только просматривать карты
+Try to build tram overhead wires either as a slight zigzag or as a straight line. Avoid excessive deviations at turns.
 
-8) Авторы моделей и текстур
+(P.S. Tram overhead wires can also be used as cables for RusTroll.)
 
-• Автор моделей троллейбуса ЗиУ-682 и ЗиУ-683: Денис (denisdolgushev@narod.ru, www.mafiadenis.narod.ru)
-• Автор модели автобуса ЛиАЗ-6212: Denis, Lexan
-• Автор модели автобуса ЛиАЗ-5256: ???
-• Автор модели автобуса Паз-32051: Wall-E, LekSTR
-• Автор модели автобуса Паз-4234: Himmel
-• Автор моделей трамваев ЛВС-86 и ЛМ-68М: 71-630; конвертация: Олег Хлюпин
-• Автор модели ЗиУ-682В0А неизвестен.
-Эти модели были немножко изменены.
+## 5) Creating Vehicle Depots
 
-• Все остальные модели созданы автором игры.
+To create vehicle depots, select the "Depots" section. A newly created world initially contains one depot named "Depot".
 
-Вы можете предоставить для игры свои модели и текстуры, а также звуки.
+You can change its name.
 
+To create parking areas for vehicles inside a depot, you need to select special splines. First, place the depot entrance by clicking the appropriate spline with the left mouse button. The entrance spline will be highlighted in green. Then place the exit, which will be highlighted in red.
 
-9) Создатели игры
+After that, you can select "Parking Tracks" and highlight the sections where vehicles will be parked.
 
-Эту игру создал Сластенин Саша.
-Домашняя страничка : sashaslastenin.narod.ru
-Начиная с версии 0.6 игру разрабатывает Николин Андрей
-C версии 0.6.2.1 игру разрабатывает Пермяков Сергей
-Версию 0.6.3.3 и 0.6.3.3.1 разработал Артемий Данилин Trollebas на основе наработок 151 билда игры.
+Depot runs should start and end at the depot exit and entrance, respectively.
 
-Официальный сайт по игре (умер): https://trancity.ucoz.ru , Группа разработки Артемия Данилина: https://vk.com/trancity_sergovsk, 
-Живая беседа по Trancity: https://vk.me/join/jUGhz9zx_O2OK5StDgDJ6Bbn4CGZI97LFdc= 
-Живая группа по Trancity: https://vk.com/club197412165
+## 6) Creating Stops
+
+To create public transport stops, select the "Stops" section.
+
+Place each stop on a separate spline (that is, not directly next to an intersection and not on an excessively long section of road).
+
+If the stop is placed on rails, you do not need to change the checkboxes. If it is placed on a road, uncheck "Tram". The "Bus" and "Trolleybus" checkboxes will be selected automatically.
+
+Next, change the stop's name. If you cannot think of a name, simply number the stops to avoid confusion later.
+
+You do not need to specify routes directly at the stop. If there are many routes, you can change the stop model.
+
+Moving stops works correctly.
+
+Adding new splines to an existing stop does not work properly. A new spline will not work unless the stop itself is moved, and routes will not recognise the new spline.
+
+## 7) Creating Traffic Lights and 8) Signals
+
+These features are not covered in this manual for the time being.
+
+• S/X - In traffic light placement mode, changes the position of the traffic light relative to the road.
+
+## 9) Creating Routes
+
+To create a route, select the "Routes" section and click the "Add Run" button.
+
+Next, find the route's terminus and start creating the route from there by selecting splines with the left mouse button.
+
+To avoid selecting every spline individually, you can press Z. This automatically follows the route to the first intersection or junction and moves the camera there.
+
+Once you have created almost the entire route, finish it on the spline where you originally started.
+
+A depot run differs in that its starting point is the depot exit. If the "To Depot" checkbox is enabled, the vehicle will display the "TO DEPOT" destination sign while travelling, and its final destination will be the depot entrance.
+
+The game supports both automatic travel time calculation and manual calculation, where you drive the route yourself.
+
+However, always make sure that tram and trolleybus routes have overhead wires along their entire length (relevant to version 0.6.3.1).
+
+## 10) Creating Schedules
+
+A schedule is a timetable for a particular route.
+
+To open the schedule menu, select any route and enable the "Show Schedules" checkbox.
+
+If no schedule exists, create one.
+
+You must specify the assigned depot and make sure it is suitable for the type of vehicle the schedule is intended for. For example, assigning a tram depot to a trolleybus or bus route would be pointless and incorrect.
+
+Next, add runs.
+
+Departure times can be set to any valid time between 00:00 and 23:59.
+
+You can select any existing route variant for a run.
+
+The arrival time will be calculated automatically by the game, or based on the travel time you specify manually in the "Travel Time" field for the run.
+
+You can also restrict the vehicles available to AI drivers on the route by selecting any vehicle type available in your game.
+
+## 11) Creating Objects
+
+You can load almost any model as an object, including buildings, overhead wire infrastructure and many other things.
+
+To open the object menu, select the "Objects" section.
+
+In the current version of this build, three Building models with different colours are available.
+
+Select an object, click the "Add Object" button and choose its location in the world.
+
+Each object will be assigned a number (Obj x).
+
+You can rotate an object using the A/Z keys or Ctrl+Left Arrow and Ctrl+Right Arrow.
+
+Raise or lower an object using D/C. Ctrl+D/C moves the object vertically in increments of 0.1 metres.
+
+## 12)
+
+---
+
+## 8) Version History
+
+### Main changes in version 0.6.3.3.1:
+
+• Editor: Added the ability to undo changes using a keyboard shortcut.
+• Editor: Overhead wires are now displayed in orange while being edited.
+• Editor: Added a button that opens the new editor manual.
+• Editor: Added the ability to take screenshots using F10, with unique filenames.
+• Editor: Added some preliminary features for future development: buttons for building overhead wires together with roads and rails, and a "Route with Autonomous Running" checkbox.
+• Editor: Implemented 3D viewing mode, although camera rotation is still unreliable.
+• Editor: Added the ability to calculate trolleybus routes with autonomous running.
+• Editor: Cursor coordinates are now displayed in metres (kilometres are still used in editing modes).
+• Editor: Wires, objects and roads can now be raised or lowered in increments of 0.1 metres.
+• Editor: Bugged wires can now be removed using the mouse wheel button.
+
+### Main changes in version 0.6.3.3 (some changes made by Artemiy Danilin, Trollebas):
+
+• Editor: Added a new "Undo" button to the top toolbar.
+• Roads are now displayed correctly.
+• Error messages translated into Russian.
+• Roads are bright again to maintain compatibility with older roads from version 0.6.3.1.
+• Added support for localising text on the loading screen, the editor window title and the editor loading screen.
+• Changed the logo (currently using the logo from the Sergovsk map).
+• Screenshots are now saved in JPG format.
+
+### Main changes in version 0.6.3.2:
+
+• Reworked the algorithms for creating and rendering splines (lighting fixed and unnecessary polygons removed).
+
+### Main changes in version 0.6.3.1:
+
+• Support for custom traffic light, signal and stop models;
+• Editor: Improved localisation;
+• Editor: Added the ability to change the signal system's signal offset;
+• Editor: Added the ability to change the height of traffic lights and signals;
+• Editor: Added the ability to change the distance between the control box and the tram switch;
+• Editor: Added the ability to select objects on the map using the mouse;
+
+### Main changes in version 0.6.3:
+
+• Initial memory usage optimisation;
+• Support for custom road and rail splines;
+• Implemented the ability to localise almost the entire game;
+• Fixed incorrect overhead wire power disconnection in the editor;
+• Fixed a crash when calculating a tram run in the editor;
+• Fixed a bug that prevented the object panel functionality from working in the editor;
+• Fixed the editor functions "Check Connections" and "Find Minimum Curve Radius";
+• Fixed system sound playback in the editor;
+• Fixed the updating of the list of stops for a run in the editor.
+
+### Main changes in version 0.6.2.9:
+
+• Switched to the SlimDX API;
+• First stage of game optimisation;
+• Rails and tram overhead wires separated;
+• Editor: Fixed a negative stop index error caused by incorrect saving of a run's stop list;
+• Editor: Fixed the "Update All Run Stops" button;
+• Fixed a rare crash caused by the error "Function does not support floating-point values";
+
+### Main changes in version 0.6.2.8:
+
+• Reworked the speed calculation algorithms for non-rail vehicles;
+• Added the ability to implement an autonomous running system for trolleybuses;
+• Minor editor changes.
+
+### Main changes in version 0.6.2.7:
+
+• Minor editor changes.
+
+### Main changes in version 0.6.2.6:
+
+• Fixed the problem of stops being skipped;
+• Full compatibility with maps from previous game versions;
+• Added a system for generating a list of stops for tram runs;
+
+### Main changes in version 0.6.2.5:
+
+• Added support for multi-car trams;
+• Object optimisation through the addition of the "Cull Distant Objects" function;
+• Added Map Mode to the game.
+
+### Main changes in version 0.6.2.1:
+
+• Added support for single-car trams;
+• Automatic control restored from version 0.6.1.
+
+### Main changes in version 0.6.2:
+
+• Generation of a stop list for each run;
+• Stops where trolleybuses and buses can stop simultaneously;
+• Fixed an error when manually specifying run travel times in the editor;
+• Fixed an error when changing route types in the editor;
+• Fixed an error when specifying the vehicle type as "Random" in bus and trolleybus schedules;
+
+### Main changes in version 0.6.1:
+
+• Added the ability to specify a texture for a schedule;
+• Added a "Random" option to the "Rolling Stock" drop-down menu in the "Schedule" panel;
+
+### Main changes in version 0.6:
+
+• Added the ability to place objects (buildings, poles, etc.) on the map;
+• Separate model.xml files for each model;
+• Ability to select the vehicle model for a schedule;
+• Each object now has its own directory;
+
+### Main changes in version 0.5:
+
+• Required Microsoft .NET Framework version changed to 2.0;
+• Rail and route structures completely redesigned; timetables introduced;
+• Roads, bridges and traffic lights introduced;
+• Trolleybuses and buses introduced;
+• Cities are now loaded entirely from files;
+• Trolleybus and bus models are also loaded from files (although these files can only be edited manually);
+• The editor can now edit almost all aspects of maps;
+• A huge number of other changes.
+
+### Main changes in version 0.4:
+
+• LM-68M tram cars introduced;
+• Added stop poles, the LVS-89 tram, and (following user requests) the LP-83 trailer car coupled to the LM-68M;
+• Rail structure significantly redesigned;
+• Switches now change position more realistically, and their position is visible;
+• Improved performance;
+• Introduced an editor that could only view maps.
+
+## 8) Model and Texture Authors
+
+• Author of the ZiU-682 and ZiU-683 trolleybus models: Denis (denisdolgushev@narod.ru, www.mafiadenis.narod.ru)
+• Authors of the LiAZ-6212 bus model: Denis, Lexan
+• Author of the LiAZ-5256 bus model: ???
+• Authors of the PAZ-32051 bus model: Wall-E, LekSTR
+• Author of the PAZ-4234 bus model: Himmel
+• Author of the LVS-86 and LM-68M tram models: 71-630; conversion by Oleg Khlyupin
+• Author of the ZiU-682V0A model: Unknown.
+
+These models have been modified slightly.
+
+• All other models were created by the game's developer.
+
+You are welcome to contribute your own models, textures and sounds to the game.
+
+## 9) Game Developers
+
+The game was originally created by Sasha Slastenin.
+
+Homepage: sashaslastenin.narod.ru
+
+Starting with version 0.6, the game was developed by Andrey Nikolin.
+
+Starting with version 0.6.2.1, the game was developed by Sergey Permyakov.
+
+Versions 0.6.3.3 and 0.6.3.3.1 were developed by Artemiy Danilin (Trollebas), based on the work from game build 151.
+
+Official game website (no longer active): https://trancity.ucoz.ru
+
+Artemiy Danilin's development group: https://vk.com/trancity_sergovsk
+
+Active Trancity discussion: https://vk.me/join/jUGhz9zx_O2OK5StDgDJ6Bbn4CGZI97LFdc=
+
+Active Trancity group: https://vk.com/club197412165
