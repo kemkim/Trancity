@@ -1,7 +1,7 @@
 # Trancity
-Доработка игры от Артемия Данилина Trollebas как дополнительная ветвь развития игры.
-Trancity - это симулятор городского общественного транспорта. В нынешних версиях можно создавать свои города. По ним будут кататься трамваи, троллейбусы и автобусы. Можно ставить здания и деревья в редакторе игры, прокладывать реалистичную контактную сеть. На маршрутах возможно введение любых расписаний, в том числе есть возможность установить на определенный наряд конкретную модель подвижного состава со своим бортовым номером, уникальным маршрутоуказателем и окрасом. Управление в симуляторе не совсем реалистичное. Есть ручное управление и автоматическое. В транспорте возможно открытие дверей и включение фар, поворотников и стоп-сигналов, манипуляции с токоприёмниками.
-# Об разработке
-Основную ветку разработки до версии 0.6 игру разрабатывал Александр Сластенин. С версии 0.6 по 0.6.2 разрабатывал Андрей Николин. С 0.6.2.1 разрабатывает Сергей Пермяков. Проследить за разработкой версий Сергея Пермякова (rew) можно тут: https://sourceforge.net/projects/trancity/
+A refinement of Artemy Danilin's game “Trollebas” as an additional branch of the game's development.
+Trancity is a public transit simulator. In the current versions, you can create your own cities. Trams, trolleybuses, and buses will run through them. You can place buildings and trees in the game editor and lay out a realistic overhead wire system. You can set any schedule for the routes, including the option to assign a specific vehicle model to a particular route, complete with its own car number, unique route indicator, and livery. The controls in the simulator aren’t entirely realistic. There are both manual and automatic control options. On vehicles, you can open doors and turn on headlights, turn signals, and brake lights, as well as operate the pantographs.
+# About the Development
+Alexander Slastenin was the lead developer for the main branch of the game up to version 0.6. From versions 0.6 through 0.6.2, Andrei Nikolin took over development. Since version 0.6.2.1, Sergey Permyakov has been the lead developer. You can follow the development of Sergey Permyakov’s (rew) versions here: https://sourceforge.net/projects/trancity/
 
-Спасибо за звуковое обновление zheka20012.
+Thank you, zheka20012, for the audio update.
